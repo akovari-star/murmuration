@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#141e26">
+<title>Murmuration — The Living Sky</title>
+<style>/* style */</style>
+</head>
+<body class="welcome loading">
+<canvas id="sky" aria-label="Murmuration"></canvas>
+<div id="poster"></div>
+<div id="shade"></div>
+<div id="curtain"></div>
+<div id="ui">
+<header>
+ <div id="brand">
+  <svg viewBox="0 0 64 46" width="57" aria-hidden="true" fill="currentColor">
+   <path d="M1 22Q14 19 26 26Q33 10 54 7C42 12 41 17 37 24L42 22L47 23L42 25Q36 33 29 33L21 42L16 39L22 32Q18 26 1 22"/>
+   <path d="M2 10Q11 10 15 13Q19 6 29 3Q22 8 21 12L25 12L21 14L18 17L14 17L10 20L12 16Q9 12 2 10M41 32Q48 31 51 35Q54 30 63 28Q57 31 56 34L59 34L56 36L52 38L49 40L49 37Z"/>
+  </svg>
+  <span data-i="brand"></span>
+ </div>
+ <div class="grow"></div>
+ <nav id="language" aria-label="Language">
+  <button lang="en" id="en">EN</button>
+  <button lang="hu" id="hu">HU</button>
+ </nav>
+ <div class="line"></div>
+ <button id="full" data-icon="full" data-tip="full"></button>
+</header>
+<section id="intro" aria-labelledby="heading">
+ <h1 id="heading" data-i="title"></h1>
+ <div class="accent"></div>
+ <p data-i="lead"></p>
+ <p data-i="body"></p>
+ <button id="start" disabled><span>OK</span><svg width="26" height="18" viewBox="0 0 26 18" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M1 9H24M16 1l8 8-8 8"/></svg></button>
+</section>
+<div id="footnote"><span data-icon="phones"></span><span data-i="phones"></span></div>
+<div id="live" hidden>
+ <div id="scienceKey" hidden><span data-i="directions"></span><span data-i="links"></span><span data-i="alarm"></span></div>
+ <div id="info" role="status"></div>
+ <button id="skip" data-icon="skip" data-tip="skip"><span data-i="skip"></span></button>
+ <div id="tools">
+  <div id="cameras" class="panel" hidden></div>
+  <div id="settings" class="panel" hidden>
+   <div class="row"><h2 data-i="settings"></h2><button id="close" data-icon="close" data-tip="close"></button></div>
+   <label><span data-i="count"></span><select id="count"></select></label>
+   <label><span data-i="quality"></span><select id="quality"></select></label>
+   <label><span data-i="speed"></span><select id="speed"></select></label>
+   <label><span data-i="day"></span><input id="day" type="range" min="0" max="100" value="100"></label>
+   <label><span data-i="wind"></span><input id="wind" type="range" min="0" max="100" value="32"></label>
+   <label><span data-i="volume"></span><input id="volume" type="range" min="0" max="100" value="65"></label>
+   <label><span data-i="music"></span><input id="music" type="checkbox" role="switch"></label>
+   <label><span data-i="science"></span><input id="science" type="checkbox" role="switch"></label>
+   <button id="reset" data-icon="reset"><span data-i="reset"></span></button>
+  </div>
+  <footer>
+   <button id="pause" data-icon="pause" data-tip="pause"></button>
+   <div class="line"></div>
+   <button id="camera" data-icon="camera" data-tip="camera" aria-controls="cameras" aria-expanded="false"><span></span><i></i></button>
+   <div class="line"></div>
+   <button id="eagle" data-icon="eagle" data-tip="eagle"><span data-i="eagle"></span></button>
+   <button id="blast" data-icon="blast" data-tip="blast"><span data-i="blast"></span></button>
+   <div class="line"></div>
+   <button id="sound" data-icon="sound" data-tip="mute"></button>
+   <button id="options" data-icon="options" data-tip="settings" aria-controls="settings" aria-expanded="false"></button>
+   <button id="hide" data-icon="hide" data-tip="hide"></button>
+  </footer>
+ </div>
+</div>
+</div>
+<div id="failure" hidden role="alert"></div>
+<noscript>Enable JavaScript and WebGL 2 to fly.</noscript>
+<script>/* app */</script>
+</body></html>

@@ -1,0 +1,3 @@
+PASS  Opening, language, all cameras, eagle, cannon, science, pause, clean view, sound, reset, skip, count and quality.
+PASS  Standard clock, touch controls, language, skip, camera, changing frames, settings, pause and restore.
+PASS  All six comparison shots, divider, three paired clips, slow motion, pause, scrub and narrow layout.

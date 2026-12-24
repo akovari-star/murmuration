@@ -1,0 +1,21 @@
+{
+  "name": "murmuration-the-living-sky",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "test": "node tools/simulation.mjs && node tools/verify.mjs && node tools/live.mjs",
+    "clouds": "sh tools/clouds.sh",
+    "simulation": "node tools/simulation.mjs",
+    "record": "node tools/record.mjs && node tools/record.mjs wing",
+    "covers": "node tools/covers.mjs",
+    "performance": "node tools/performance.mjs",
+    "models": "node tools/export-birds.mjs",
+    "compare": "node tools/comparison.mjs",
+    "review-test": "node tools/review-test.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2",
+    "playwright": "1.62.1"
+  }
+}

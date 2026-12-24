@@ -1,0 +1,15 @@
+import {readFileSync as read, writeFileSync as write, mkdirSync} from 'node:fs'
+import {execFileSync} from 'node:child_process'
+const bundle=file=>execFileSync(process.env.ESBUILD||'node_modules/.bin/esbuild',[file,'--loader:.jpg=dataurl','--bundle','--minify','--target=es2022','--legal-comments=inline'],{encoding:'utf8',maxBuffer:24e6})
+mkdirSync('dist',{recursive:true})
+const js=bundle('src/main.js')
+const worker=bundle('src/worker.js')
+const texture=name=>'data:image/jpeg;base64,'+read('assets/'+name+'.jpg').toString('base64')
+const html=read('src/template.html','utf8')
+ .replace('/* style */',()=>read('src/style.css','utf8').replace('@poster',()=>texture('poster')).replace('@portrait',()=>texture('portrait')))
+ .replace('</head>',()=>'<!-- '+read('vendor/LICENSE','utf8')+' -->\n</head>')
+ .replace('/* app */',()=>('const WORKER='+JSON.stringify(worker)+';\n'+js).replace(/<\/script/gi,'<\\/script'))
+write('dist/index.html',html)
+write('Murmuration.html',html)
+write('dist/THREE-LICENSE.txt',read('vendor/LICENSE'))
+console.log('Built dist/index.html', Math.round(Buffer.byteLength(html)/1024)+' KiB')

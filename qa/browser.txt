@@ -1,0 +1,11 @@
+[
+  'ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (LLVM 10.0.0) (0x0000C0DE)), SwiftShader driver)',
+  648,
+  365
+]
+Economy, documentary, single 1/30 s update + render + forced pixel readback. 1 warmup, 3 samples. Not display FPS.
+{ count: 1000, search: 'CPU', ms: [ 464, 484, 480 ] }
+{ count: 5000, search: 'CPU', ms: [ 555, 592, 587 ] }
+{ count: 10000, search: 'CPU', ms: [ 697, 652, 674 ] }
+{ count: 25000, search: 'CPU', ms: [ 961, 1030, 1013 ] }
+{ count: 50000, search: 'CPU', ms: [ 1549, 1533, 1552 ] }
