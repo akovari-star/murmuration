@@ -4,6 +4,8 @@
 
 ![A starling flock over the lake at sunset](qa/after/eight.jpg)
 
+**New, in progress:** [▶ the photoreal edition](https://akovari-star.github.io/murmuration/photoreal/), with a physical sky, volumetric clouds and one shared light. It needs a fast graphics card. [What differs](photoreal/README.md)
+
 [See the visual comparison](qa/compare.html) · [Read the 15 changes and measurements](qa/README.md)
 
 Open **Murmuration.html** in a browser with hardware acceleration and WebGL 2. It starts in English. Choose EN or HU and click **OK**. Give the soundscape a moment to build. The first shot rises over the lake for 30 seconds of simulation time. Move the pointer or tap the landscape to bring up the controls during this shot.
